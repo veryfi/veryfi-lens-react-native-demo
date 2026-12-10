@@ -1,5 +1,5 @@
-#import <RCTDefaultReactNativeFactoryDelegate.h>
-#import <RCTReactNativeFactory.h>
+#import <React/RCTDefaultReactNativeFactoryDelegate.h>
+#import <React/RCTReactNativeFactory.h>
 #import <UIKit/UIKit.h>
 
 @interface ReactNativeDelegate : RCTDefaultReactNativeFactoryDelegate
