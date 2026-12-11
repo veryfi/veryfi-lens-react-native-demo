@@ -40,7 +40,8 @@ target 'veryfi_lens_react_native_demo' do
       :mac_catalyst_enabled => false,
       # :ccache_enabled => true
     )
-
+    
+    
     # https://iamdevjay.medium.com/xcode-26-4-just-broke-your-react-native-build-yeah-mine-too-heres-the-fix-9348b1921b39
     # Xcode 26 workaround: patch fmt to disable consteval
       fmt_base = File.join(installer.sandbox.root, 'fmt', 'include', 'fmt', 'base.h')
@@ -57,7 +58,5 @@ target 'veryfi_lens_react_native_demo' do
           end
         end
       end
-
-
   end
 end

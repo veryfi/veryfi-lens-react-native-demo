@@ -5,11 +5,6 @@
 
 @implementation ReactNativeDelegate
 
-- (NSURL *)sourceURLForBridge:(RCTBridge *)bridge
-{
-  return [self bundleURL];
-}
-
 - (NSURL *)bundleURL
 {
 #if DEBUG
